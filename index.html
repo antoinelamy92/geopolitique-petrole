@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La géopolitique du pétrole - Cours interactif</title>
+<style>
+  body { margin:0; font-family: Arial, sans-serif; display:flex; height:100vh; }
+  nav { width:250px; background:#1f2937; color:#fff; padding:20px; box-sizing:border-box; overflow-y:auto; }
+  nav h2 { color:#fbbf24; margin-bottom:20px; font-size:20px; }
+  nav ul { list-style:none; padding:0; }
+  nav li { padding:10px; cursor:pointer; border-radius:5px; }
+  nav li:hover { background:#374151; }
+  nav li.active { background:#fbbf24; color:#000; font-weight:bold; }
+  main { flex:1; padding:20px; overflow-y:auto; }
+  h1,h2,h3 { margin-top:0; }
+  button { margin:5px 0; padding:8px 12px; background:#fbbf24; border:none; border-radius:5px; cursor:pointer; }
+  button:hover { background:#f59e0b; }
+  .quiz-question { margin-top:15px; }
+  .quiz-option { display:block; margin:5px 0; }
+  .hidden { display:none; }
+  .video { background:#f3f4f6; padding:10px; border-radius:5px; margin:10px 0; }
+</style>
+</head>
+<body>
+
+<nav>
+  <h2>La géopolitique du pétrole</h2>
+  <ul id="menu">
+    <li class="active" data-week="1">Semaine 1 : Histoire et émergence</li>
+    <li data-week="2">Semaine 2 : Guerre froide et OPEP</li>
+    <li data-week="3">Semaine 3 : Conflits et multinationales</li>
+    <li data-week="4">Semaine 4 : Transition énergétique</li>
+  </ul>
+</nav>
+
+<main id="content">
+  <!-- Contenu dynamique chargé ici -->
+</main>
+
+<script>
+// Contenu du cours
+const courseContent = {
+  1: {
+    title: "Semaine 1 – Naissance d’une puissance",
+    objectives: [
+      "Comprendre l’origine de l’industrie pétrolière",
+      "Identifier les premières puissances pétrolières",
+      "Situer le pétrole dans l’évolution du capitalisme et des empires"
+    ],
+    videos: [
+      { title:"Introduction : pourquoi le pétrole change le monde", script:"Présentation des usages du pétrole, révolution industrielle, lien énergie-puissance." },
+      { title:"Des puits de Pennsylvanie aux champs du Caucase", script:"Histoire des premières extractions, Rockefeller, Nobel." },
+      { title:"L’émergence des majors", script:"Standard Oil et domination américaine, intégration verticale." },
+      { title:"Pétrole et guerres mondiales", script:"Pétrole comme ressource stratégique 1ère et 2nde GM." }
+    ],
+    readings: [
+      "Daniel Yergin, The Prize, chap.1-4",
+      "Jacques Lévy & Michel Lussault, Dictionnaire de la géographie et de l’espace des sociétés"
+    ],
+    quiz: [
+      { question:"Quelle fut la première région productrice de pétrole ?", options:["Pennsylvanie","Caucase","Arabie Saoudite","Venezuela"], answer:0 },
+      { question:"Quel rôle joua Standard Oil dans la structuration du marché mondial ?", options:["Production locale","Domination mondiale","Transport maritime","Aucune influence"], answer:1 },
+      { question:"Pourquoi le pétrole fut-il stratégique durant les guerres mondiales ?", options:["Chauffage","Mobilisation des troupes","Moteur et aviation","Couture militaire"], answer:2 },
+      { question:"Citez deux conséquences géopolitiques de la montée du pétrole.", options:["Industrialisation, conflits","Paix mondiale, prospérité","Réduction des guerres, urbanisation","Colonisation d’Afrique, déforestation"], answer:0 },
+      { question:"Expliquez la notion de “malédiction des ressources”", options:["Richesse qui engendre pauvreté et conflits","Source d’énergie renouvelable","Technique de raffinage","Aucune de ces réponses"], answer:0 }
+    ]
+  },
+  2: {
+    title:"Semaine 2 – Guerre froide et OPEP",
+    objectives:[
+      "Comprendre le rôle du pétrole dans la bipolarisation mondiale",
+      "Analyser la création de l’OPEP",
+      "Étudier les chocs pétroliers"
+    ],
+    videos:[
+      { title:"Les États-Unis, gendarmes du pétrole mondial", script:"Compagnies américaines au Moyen-Orient, pacte du Quincy." },
+      { title:"L’OPEP : l’arme du pétrole", script:"Création 1960, souveraineté, nationalisations." },
+      { title:"Chocs pétroliers 1973 et 1979", script:"Guerre du Kippour, révolution iranienne, conséquences économiques." },
+      { title:"Reconfiguration du marché années 1980", script:"Réponse OCDE, finance pétrolière, chute des prix." }
+    ],
+    readings:[
+      "Pierre Noël, Énergie et relations internationales, IFRI",
+      "Fatiha Talahite, L’OPEP, cinquante ans après"
+    ],
+    quiz:[
+      { question:"Causes du premier choc pétrolier ?", options:["Guerre du Kippour","Révolution russe","Découverte du Texas","Aucune"], answer:0 },
+      { question:"Quels pays fondèrent l’OPEP ?", options:["Arabie Saoudite, Iran, Irak, Koweït, Venezuela","USA, Canada","Russie, Chine","France, Allemagne"], answer:0 },
+      { question:"Stratégie Arabie saoudite années 1980 ?", options:["Augmentation production, baisse prix","Isolation","Nationalisation totale","Pas de stratégie"], answer:0 },
+      { question:"Lien pétrole-guerre froide ?", options:["Contrôle stratégique","Énergie domestique","Économie agricole","Aucune"], answer:0 },
+      { question:"Réponse pays consommateurs ?", options:["Stockage et diversification","Attente passive","Colonisation","Ignorance"], answer:0 }
+    ]
+  },
+  3: {
+    title:"Semaine 3 – Conflits et multinationales",
+    objectives:[
+      "Comprendre le rôle du pétrole dans les conflits récents",
+      "Analyser les logiques de sécurité énergétique",
+      "Identifier acteurs privés et étatiques"
+    ],
+    videos:[
+      { title:"Pétrole et guerres du Golfe", script:"1990-1991 et 2003, enjeux économiques et militaires." },
+      { title:"Russie, Chine, USA : triangle énergétique", script:"Stratégies d’accès, pipelines." },
+      { title:"Majors vs compagnies nationales", script:"ExxonMobil, Aramco, Gazprom, CNPC." },
+      { title:"Pétrole, corruption et conflits internes", script:"Nigeria, Venezuela, Irak, malédiction des ressources." }
+    ],
+    readings:[
+      "Thérèse Delpech, L’énergie et la puissance",
+      "Rapports annuels BP Statistical Review of World Energy"
+    ],
+    quiz:[
+      { question:"Motivations énergétiques derrière guerre Irak ?", options:["Contrôle pétrole","Religion","Tourisme","Culture"], answer:0 },
+      { question:"Place de la Russie ?", options:["Producteur majeur et exportateur stratégique","Petit producteur","Consommateur faible","Aucune influence"], answer:0 },
+      { question:"Pourquoi compagnies nationales dominent ?", options:["Contrôle État","Libéralisme","Technologie","Publicité"], answer:0 },
+      { question:"Sécurité énergétique ?", options:["Assurer approvisionnement stable","Augmenter prix","Réduire production","Aucune"], answer:0 },
+      { question:"Exemples malédiction des ressources ?", options:["Nigeria, Venezuela","USA, Canada","Norvège, Suède","Japon, Corée"], answer:0 }
+    ]
+  },
+  4: {
+    title:"Semaine 4 – Transition énergétique",
+    objectives:[
+      "Comprendre défis de la transition énergétique",
+      "Identifier enjeux climatiques et géopolitiques",
+      "Réfléchir aux futurs possibles du pétrole"
+    ],
+    videos:[
+      { title:"La fin du pétrole ? Mythe ou horizon", script:"Déclin demande, technologies alternatives." },
+      { title:"Pétrole et climat : dilemme global", script:"COP21, décarbonation, tensions Nord/Sud." },
+      { title:"Géopolitique de la transition énergétique", script:"Nouvelles dépendances : terres rares, batteries, hydrogène." },
+      { title:"Futurs du pétrole : scénarios 2050", script:"Trois scénarios : maintien, mutation, déclin." }
+    ],
+    readings:[
+      "Fatih Birol, World Energy Outlook 2024",
+      "François Lévêque, Économie du climat et de l’énergie"
+    ],
+    quiz:[
+      { question:"Quels sont les enjeux de la transition ?", options:["Climat, sécurité, économie","Musique, cinéma","Tourisme, sport","Aucune"], answer:0 },
+      { question:"Trois scénarios 2050 ?", options:["Maintien, mutation, déclin","Guerre, paix, chaos","Croissance, stagnation, récession","Aucune"], answer:0 },
+      { question:"Exemple dépendance nouvelle ?", options:["Terres rares, batteries","Pétrole classique","Charbon","Bois"], answer:0 },
+      { question:"Lien pétrole-climat ?", options:["Dilemme énergie vs émissions","Pas de lien","Énergie domestique","Aucune"], answer:0 },
+      { question:"Exemple pays leader transition ?", options:["Norvège, Allemagne","USA, Canada","France, Japon","Chine, Inde"], answer:0 }
+    ]
+  }
+};
+
+// Fonction pour générer le contenu
+function loadWeek(week) {
+  const data = courseContent[week];
+  const content = document.getElementById('content');
+  content.innerHTML = `<h1>${data.title}</h1>
+    <h3>Objectifs d’apprentissage :</h3>
+    <ul>${data.objectives.map(o=>`<li>${o}</li>`).join('')}</ul>
+    <h3>Vidéos :</h3>
+    ${data.videos.map(v=>`<div class="video"><strong>${v.title}</strong><p>${v.script}</p></div>`).join('')}
+    <h3>Lectures complémentaires :</h3>
+    <ul>${data.readings.map(r=>`<li>${r}</li>`).join('')}</ul>
+    <h3>Quiz :</h3>
+    <div id="quiz-container"></div>`;
+  
+  const quizContainer = document.getElementById('quiz-container');
+  data.quiz.forEach((q, i)=>{
+    const div = document.createElement('div');
+    div.className = 'quiz-question';
+    div.innerHTML = `<p>${i+1}. ${q.question}</p>` +
+      q.options.map((opt,j)=>`<label class="quiz-option"><input type="radio" name="q${i}" value="${j}"> ${opt}</label>`).join('') +
+      `<button onclick="checkAnswer(${week}, ${i})">Valider</button> <span id="result${i}"></span>`;
+    quizContainer.appendChild(div);
+  });
+}
+
+// Fonction pour vérifier réponse
+function checkAnswer(week, qIndex) {
+  const data = courseContent[week];
+  const radios = document.getElementsByName(`q${qIndex}`);
+  let selected = -1;
+  radios.forEach(r=>{ if(r.checked) selected = parseInt(r.value); });
+  const result = document.getElementById(`result${qIndex}`);
+  if(selected === -1) { result.innerText = "Sélectionnez une option"; result.style.color="red"; return; }
+  if(selected === data.quiz[qIndex].answer) { result.innerText="✅ Correct"; result.style.color="green"; }
+  else { result.innerText=`❌ Incorrect (Réponse: ${data.quiz[qIndex].options[data.quiz[qIndex].answer]})`; result.style.color="red"; }
+}
+
+// Navigation menu
+const menuItems = document.querySelectorAll('#menu li');
+menuItems.forEach(item=>{
+  item.addEventListener('click', ()=>{
+    menuItems.forEach(i=>i.classList.remove('active'));
+    item.classList.add('active');
+    loadWeek(item.dataset.week);
+  });
+});
+
+// Charger Semaine 1 par défaut
+loadWeek(1);
+</script>
+
+</body>
+</html>
